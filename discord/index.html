@@ -4,8 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0; url=https://discord.gg/R9RaNm2bWs">
     <title>Redirecting...</title>
+<script src="/static/js/eula-gate.js"></script>
+<script>
+function goDiscord(){window.location.href="https://discord.gg/R9RaNm2bWs";}
+if(window.WNYTQ_EULA_OK){goDiscord();}else{document.addEventListener("wnytq-eula-accepted",goDiscord);}
+</script>
 </head>
 <body>
     <p>Redirecting you to Discord...</p>
