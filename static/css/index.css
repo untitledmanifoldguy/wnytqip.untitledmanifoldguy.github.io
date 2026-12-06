@@ -150,6 +150,13 @@ footer {
 }
 
 @media (max-width: 950px) {
+    iframe.rss-frame {
+        width: 95vw !important;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 950px) {
     iframe.eula-frame {
         width: 95vw !important;
         min-width: 0;
