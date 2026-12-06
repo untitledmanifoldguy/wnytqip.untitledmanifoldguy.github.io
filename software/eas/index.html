@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EAS Software - WNYTQ-IP</title>
+    <link rel="icon" href="../../static/img/icon.png">
+    <link rel="stylesheet" href="../../static/css/index.css">
+</head>
+<body>
+    <div class="title-bar">
+        <div class="title-text">WNYTQ-IP - EAS Software</div>
+
+        <nav class="title-nav">
+            <a href="/">Home</a>
+            <a href="/news">News</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Software ▼</button>
+                <div class="dropdown-content">
+                    <a href="/software/eas">EAS System</a>
+                    <a href="/software/azuracast">Azuracast</a>
+                    <a href="/software/WNBHS">WNBHS</a>
+                    <a href="/software/live-streams">Live Streams</a>
+                </div>
+            </div>
+            <a href="/announcement">Announcement</a>
+            <a href="/about-us">About Us</a>
+            <a href="/eula">EULA</a>
+        </nav>
+    </div>
+
+    <br><br>
+    <div class="banner">EAS Software</div>
+
+    <main>
+        <p>At WNYTQ-IP, we provide EAS messages from multiple sources:</p>
+
+        <p><strong>GWES CAR</strong> — Sourced through the WNYTQ-IP EAS software via the Global Weather &amp; EAS Society's CAR feed. The GWES CAR feed is received through the WNYTQ-IP IPAWS CAP feed.</p>
+
+        <p><strong>NEAR (National Emergency Alert Relay)</strong> — A system running on a dedicated laptop that listens to WHYY-FM Philadelphia via radio, decodes EAS headers, and records alerts as they are broadcast. The decoded alerts are then relayed to the WNYTQ-IP EAS software, which forwards them as NEAR alerts. NEAR is limited to National EAS alerts, Required Monthly Tests, and Required Weekly Tests. National EAS alerts received through NEAR are also sent over the WNYTQ-IP IPAWS CAP feed.</p>
+
+        <p><strong>EAS Software Automated Testing</strong> — Generated directly by the WNYTQ-IP EAS software for internal system verification. This includes tests such as the Weekly Test and Monthly Test.</p>
+
+        <p><strong>Live EAS System</strong> — Used for Emergency Programming Statements and for testing other systems that utilize EAS. This handles alerts that do not originate from any of the automated sources above. Alerts sent through the Live EAS System are also sent over the WNYTQ-IP IPAWS CAP feed.</p>
+
+        <p><strong>Crawl Screen</strong> — Used during WNYTQ-IP YouTube Live Streams. The Crawl Screen gets alert message data directly from the WNYTQ-IP EAS software and displays the information as a scrolling text bar. For example: "An EAS Participant has issued a Required Weekly Test for the following counties or areas: Burlington County, NJ. Message from WNYTQ-IP." The crawl may not always display successfully.</p>
+
+        <p><strong>EAS Logger</strong> — Built into both the WNYTQ-IP EAS Software and the Live EAS System. The EAS Logger records all alerts sent. It is based on OPENEndec, with modifications that include source identification and audio logging.</p>
+
+        <p>Since August 1, 2026, at around 4:21 PM EDT, WNYTQ-IP has operated a CAP feed using the IPAWS CAP format. The feed can be accessed at:<br>
+        <a href="https://wnytquscap.untitledmanifoldguy.com/IPAWSOPEN_EAS_SERVICE/rest/feed">https://wnytquscap.untitledmanifoldguy.com/IPAWSOPEN_EAS_SERVICE/rest/feed</a></p>
+    </main>
+
+    <br>
+    <footer>© 2026 WNYTQ-IP · All Rights Reserved. An Untitled Manifold Guy (commonly known as EASManifoldWX) &amp; BurlingtonCountyWX Production</footer>
+</body>
+</html>
