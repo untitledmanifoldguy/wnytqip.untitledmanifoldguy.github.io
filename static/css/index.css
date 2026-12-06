@@ -132,6 +132,30 @@ footer {
     }
 }
 
+.rss-frame {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 85vw !important;
+    max-width: 1450px !important;
+    height: 800px;
+
+    display: block;
+    margin: 20px 0;
+
+    border: 2px solid black;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+@media (max-width: 950px) {
+    iframe.eula-frame {
+        width: 95vw !important;
+        min-width: 0;
+    }
+}
+
 .title-nav {
     margin-left: auto;
     display: flex;
