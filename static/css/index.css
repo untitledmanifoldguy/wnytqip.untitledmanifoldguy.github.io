@@ -156,13 +156,6 @@ footer {
     }
 }
 
-@media (max-width: 950px) {
-    iframe.eula-frame {
-        width: 95vw !important;
-        min-width: 0;
-    }
-}
-
 .title-nav {
     margin-left: auto;
     display: flex;
