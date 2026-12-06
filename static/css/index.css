@@ -221,3 +221,50 @@ main h1,
 main p {
     text-align: left !important;
 }
+
+/* About Us */
+
+.about-card {
+    background-color: whitesmoke;
+    border: 1px solid white;
+    border-radius: 12px;
+    padding: 4px 24px 20px;
+    margin: 24px 0;
+}
+
+.about-card h2 {
+    margin: 20px 0 8px;
+}
+
+.about-card ul {
+    margin: 8px 0;
+    padding-left: 22px;
+    line-height: 1.7;
+}
+
+.about-card p {
+    line-height: 1.6;
+}
+
+.launch-box {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 16px;
+    margin: 24px 0;
+}
+
+.launch-box .launch-date {
+    font-size: clamp(20px, 4vw, 30px);
+    text-transform: uppercase;
+}
+
+.launch-box .launch-sub {
+    margin: 6px 0 0;
+    color: gainsboro;
+    font-size: 14px;
+}
+
+main .launch-box p {
+    text-align: center !important;
+}

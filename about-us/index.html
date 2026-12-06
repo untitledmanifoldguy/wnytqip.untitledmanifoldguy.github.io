@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us - WNYTQ-IP</title>
+    <link rel="icon" href="../static/img/icon.png">
+    <link rel="stylesheet" href="../static/css/index.css?v=3">
+    <script src="/static/js/eula-gate.js"></script>
+</head>
+<body>
+    <div class="title-bar">
+        <div class="title-text">WNYTQ-IP - About Us</div>
+
+        <nav class="title-nav">
+            <a href="/">Home</a>
+            <a href="/news">News</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Software ▼</button>
+                <div class="dropdown-content">
+                    <a href="/software/eas">EAS System</a>
+                    <a href="/software/azuracast">Azuracast</a>
+                    <a href="/software/WNBHS">WNBHS</a>
+                    <a href="/software/live-streams">Live Streams</a>
+                </div>
+            </div>
+            <a href="/announcement">Announcement</a>
+            <a href="/about-us">About Us</a>
+            <a href="/contact">Contact Us</a>
+            <a href="/eula">EULA</a>
+        </nav>
+    </div>
+
+    <br><br>
+    <div class="banner">About Us</div>
+
+    <main>
+        <h1>Welcome to WNYTQ-IP</h1>
+        <p>WNYTQ-IP is an IP radio station bringing you music, weather information, news, and more, all streamed over the internet.</p>
+
+        <div class="launch-box">
+            <p class="launch-date">On the air since March 7, 2026</p>
+            <p class="launch-sub">Launched at 6:00 PM Eastern Time (America/New_York) · <span id="on-air-time"></span></p>
+        </div>
+
+        <section class="about-card">
+            <h2>What we do</h2>
+            <ul>
+                <li><strong>Music</strong> to keep you company around the clock.</li>
+                <li><strong>Weather information</strong> to help you stay ahead of conditions.</li>
+                <li><strong>News</strong> to keep you up to date.</li>
+                <li><strong>And more</strong>, with new channels and features added as we grow.</li>
+            </ul>
+            <p>Head to the <a href="/">home page</a> to choose a stream, or check the <a href="/announcement">announcements</a> for the latest updates.</p>
+        </section>
+
+        <section class="about-card">
+            <h2>Who runs WNYTQ-IP</h2>
+            <p>WNYTQ-IP is run by
+                <a href="https://www.youtube.com/channel/UCKSKq7Mjf87AnwEdL8trO6w">EASManifoldWX</a>
+                (Untitled Manifold Guy) and
+                <a href="https://www.youtube.com/channel/UCNB7ntRh6x727IeHDuifZRA">BurlingtonCountyWX</a>.</p>
+        </section>
+
+        <section class="about-card">
+            <h2>Good to know</h2>
+            <ul>
+                <li>WNYTQ-IP is an internet-only station. We don't broadcast over the airwaves and aren't licensed to do so.</li>
+                <li>We are not affiliated with or endorsed by The Weather Channel&reg;.</li>
+                <li>By using WNYTQ-IP, you agree to our <a href="/eula">End User License Agreement</a>.</li>
+            </ul>
+        </section>
+
+        <section class="about-card">
+            <h2>Get in touch</h2>
+            <p>Questions, feedback, or reports? Visit our <a href="/contact">Contact Us</a> page or join us on <a href="/discord">Discord</a>.</p>
+        </section>
+    </main>
+
+    <script>
+    (function () {
+        var launch = new Date("2026-03-07T18:00:00-05:00");
+        var out = document.getElementById("on-air-time");
+        if (!out) return;
+        var days = Math.floor((Date.now() - launch.getTime()) / 86400000);
+        if (days >= 0) {
+            out.textContent = "Day " + (days + 1) + " on the air";
+        } else {
+            out.textContent = "Launching soon";
+        }
+    })();
+    </script>
+
+    <footer>
+        © 2026 WNYTQ-IP · All Rights Reserved. An Untitled Manifold Guy (commonly known as EASManifoldWX) &amp; BurlingtonCountyWX Production
+    </footer>
+</body>
+</html>
