@@ -12,24 +12,10 @@
     <div class="title-bar">
         <div class="title-text">WNYTQ-IP - EAS Software</div>
 
-        <nav class="title-nav">
-            <a href="/">Home</a>
-            <a href="/news">News</a>
-
-            <div class="dropdown">
-                <button class="dropbtn">Software ▼</button>
-                <div class="dropdown-content">
-                    <a href="/software/eas">EAS System</a>
-                    <a href="/software/azuracast">Azuracast</a>
-                    <a href="/software/WNBHS">WNBHS</a>
-                    <a href="/software/live-streams">Live Streams</a>
-                </div>
-            </div>
-            <a href="/announcement">Announcement</a>
-            <a href="/about-us">About Us</a>
-            <a href="/contact">Contact Us</a>
-            <a href="/eula">EULA</a>
-        </nav>
+        <nav class="title-nav" id="title-nav"></nav>
+        <script>
+            fetch("/static/nav.html").then(r => r.text()).then(h => document.getElementById("title-nav").innerHTML = h);
+        </script>
     </div>
 
     <br><br>
