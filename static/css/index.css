@@ -273,10 +273,33 @@ main .launch-box p {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
     text-align: center;
+}
+
+.stream-option > a {
+    display: block;
+    box-sizing: border-box;
+    height: 44px;
+    line-height: 44px;
+    padding: 0 18px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.stream-option > a:hover {
+    background-color: dimgray;
 }
 
 .stream-option p {
     margin: 8px 0 0;
     font-size: 13px;
+    line-height: normal;
+    text-align: center;
 }
