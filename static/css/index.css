@@ -268,3 +268,15 @@ main p {
 main .launch-box p {
     text-align: center !important;
 }
+
+.stream-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.stream-option p {
+    margin: 8px 0 0;
+    font-size: 13px;
+}
